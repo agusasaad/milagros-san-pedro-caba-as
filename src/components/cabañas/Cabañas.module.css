@@ -79,7 +79,7 @@
   }
   .content_carrucel {
     display: flex;
-    width: calc(350px * 12);
+    width: calc(350px * 6);
     animation: animacion 50s linear infinite;
   }
 
