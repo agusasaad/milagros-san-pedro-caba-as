@@ -1,7 +1,8 @@
-import { Inter, Lustria } from 'next/font/google'
+import { Poppins, Lustria } from 'next/font/google'
 import './globals.css'
+import NavBar from '@/components/navBar/NavBar'
 
-const inter = Inter({
+const poppins = Poppins({
   variable: '--font-inter',
   subsets: ['latin'],
   display: 'swap',
@@ -23,7 +24,8 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang='en'>
-      <body className={`${inter.variable} ${lustria.variable}`}>
+      <body className={`${poppins.className} ${lustria.variable}`}>
+        <NavBar />
         {children}
       </body>
     </html>

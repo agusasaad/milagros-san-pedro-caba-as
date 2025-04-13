@@ -1,16 +1,14 @@
 .container_home_page {
   width: 100%;
-  height: 100vh;
+  height: auto;
+  min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url('./../../assets/image/background.webp');
+  background-image: url('./../../assets/image/Group\ 4.png');
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  position: sticky;
-  top: 0px;
-  z-index: -1;
 }
 
 .content {
@@ -18,40 +16,100 @@
   text-align: center;
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.content span {
+  font-size: 13px;
+  padding: 7px 20px;
+  display: flex;
   align-items: center;
-  gap: 10px;
-  margin-top: -50px;
+  gap: 7px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.219);
+  backdrop-filter: blur(5px);
+  border: 1px solid white;
+  color: white;
+  margin-bottom: 10px;
 }
 
 .content h1 {
   font-size: 60px;
   font-family: var(--font-lustria);
+  color: var(--title-white);
   line-height: 75px;
   font-weight: 400;
   text-wrap: balance;
   font-display: swap;
-  color: white;
+  text-align: start;
 }
 
 .content p {
   font-size: 18px;
   font-family: var(--font-inter);
-  font-weight: 400;
-  line-height: 30px;
+  color: white;
+  font-weight: 300;
+  line-height: 35px;
   font-display: swap;
+  text-align: start;
+  letter-spacing: 0.2px;
+}
+
+.content a {
+  border: 1px solid var(--title-white);
+  width: 200px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  font-weight: 400;
+  font-family: inherit;
+  font-size: 16px;
+  border-radius: 30px;
   color: white;
 }
 
-@media (max-width: 425px) {
+@media (max-width: 768px) {
+  .content {
+    gap: 10px;
+  }
+  .content h1 {
+    font-size: 50px;
+    line-height: 70px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container_home_page {
+    background-position: bottom;
+    align-items: flex-start;
+    padding-top: 130px;
+  }
   .content {
     gap: 5px;
+    width: 90%;
+    align-items: center;
   }
   .content h1 {
     font-size: 40px;
-    line-height: 55px;
+    line-height: 57px;
+    text-wrap: balance;
+    text-align: center;
+  }
+  .content p br {
+    display: none;
   }
   .content p {
     font-size: 16px;
-    line-height: 30px;
+    line-height: 33px;
+    text-align: center;
+  }
+
+  .content a {
+    font-size: 16px;
+    letter-spacing: 0.3px;
   }
 }

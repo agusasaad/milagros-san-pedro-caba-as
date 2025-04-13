@@ -1,0 +1,74 @@
+'use client'
+import Link from 'next/link'
+import styles from './NavBar.module.css'
+import Hamburguer from '@/assets/icon/Hamburguer'
+import { useEffect, useRef, useState } from 'react'
+import { animationNavBar, toggleMenuAnimation } from '@/animations/Gsap'
+
+const NavBar = () => {
+  const [showMenu, setShowMenu] = useState(false)
+  const logoRef = useRef(null)
+  const list = useRef(null)
+  const itemsRef = useRef([])
+  const buttonRef = useRef(null)
+  const items = [
+    {
+      name: 'Home',
+      redirect: '/',
+    },
+    {
+      name: 'Cabañas',
+      redirect: '#cabañas',
+    },
+    {
+      name: 'Dia de Campo',
+      redirect: '#diadecampo',
+    },
+    {
+      name: 'Egresados',
+      redirect: '#egresados',
+    },
+    {
+      name: 'Retiro',
+      redirect: '#retiro',
+    },
+  ]
+
+  useEffect(() => {
+    animationNavBar({ buttonRef })
+  }, [])
+
+  useEffect(() => {
+    if (window.innerWidth > 1000) return
+    toggleMenuAnimation(list.current, itemsRef.current, showMenu)
+  }, [showMenu])
+
+  return (
+    <header className={styles.header} id='header'>
+      <nav>
+        <div className={styles.logo}>
+          <h3 ref={logoRef}>Cabañas Milagros</h3>
+        </div>
+        <ul ref={list}>
+          {items.map((item, index) => (
+            <li key={index} ref={(el) => (itemsRef.current[index] = el)}>
+              <Link href={item.redirect}>{item.name}</Link>
+            </li>
+          ))}
+        </ul>
+        <button className={styles.button_contact} ref={buttonRef}>
+          Contactanos
+        </button>
+        <button
+          aria-label='menu_hamburguesa'
+          className={styles.Hamburguer}
+          onClick={() => setShowMenu(!showMenu)}
+        >
+          <Hamburguer showMenu={showMenu} />
+        </button>
+      </nav>
+    </header>
+  )
+}
+
+export default NavBar
