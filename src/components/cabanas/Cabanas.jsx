@@ -1,4 +1,4 @@
-import styles from './Cabañas.module.css'
+import styles from './Cabanas.module.css'
 import image_0001 from '@/assets/image/carrucel/IMG-20250206-WA0001.jpg'
 import image_0002 from '@/assets/image/carrucel/IMG-20250206-WA0002.jpg'
 import image_0003 from '@/assets/image/carrucel/IMG-20250206-WA0003.jpg'
@@ -7,7 +7,7 @@ import image_0005 from '@/assets/image/carrucel/IMG-20250206-WA0005.jpg'
 import image_0006 from '@/assets/image/carrucel/IMG-20250206-WA0006.jpg'
 import Image from 'next/image'
 
-const Cabañas = () => {
+const Cabanas = () => {
   const array = [
     image_0001,
     image_0002,
@@ -42,4 +42,4 @@ const Cabañas = () => {
   )
 }
 
-export default Cabañas
+export default Cabanas

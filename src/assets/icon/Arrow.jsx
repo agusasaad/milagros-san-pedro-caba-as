@@ -3,7 +3,7 @@ const Arrow = ({
   height = '24',
   color = 'rgb(49, 49, 49)',
   className = '',
-  isRight = false,
+  isDown = false,
 }) => (
   <svg
     stroke={color}
@@ -15,7 +15,7 @@ const Arrow = ({
     xmlns='http://www.w3.org/2000/svg'
     className={className}
     style={{
-      transform: isRight ? 'rotate(180deg)' : 'none',
+      transform: isDown ? 'rotate(90deg)' : 'rotate(-90deg)',
       transition: 'transform 0.3s ease',
     }}
   >

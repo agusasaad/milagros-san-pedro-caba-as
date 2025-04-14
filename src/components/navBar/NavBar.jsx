@@ -3,7 +3,11 @@ import Link from 'next/link'
 import styles from './NavBar.module.css'
 import Hamburguer from '@/assets/icon/Hamburguer'
 import { useEffect, useRef, useState } from 'react'
-import { animationNavBar, toggleMenuAnimation } from '@/animations/Gsap'
+import {
+  animateInNavBar,
+  animationNavBar,
+  toggleMenuAnimation,
+} from '@/animations/Gsap'
 
 const NavBar = () => {
   const [showMenu, setShowMenu] = useState(false)
@@ -13,7 +17,7 @@ const NavBar = () => {
   const buttonRef = useRef(null)
   const items = [
     {
-      name: 'Home',
+      name: 'Inicio',
       redirect: '/',
     },
     {
@@ -35,6 +39,7 @@ const NavBar = () => {
   ]
 
   useEffect(() => {
+    animateInNavBar(logoRef.current, itemsRef.current, buttonRef.current)
     animationNavBar({ buttonRef })
   }, [])
 
@@ -46,12 +51,16 @@ const NavBar = () => {
   return (
     <header className={styles.header} id='header'>
       <nav>
-        <div className={styles.logo}>
+        <Link href={'/'} className={styles.logo}>
           <h3 ref={logoRef}>Cabañas Milagros</h3>
-        </div>
+        </Link>
         <ul ref={list}>
           {items.map((item, index) => (
-            <li key={index} ref={(el) => (itemsRef.current[index] = el)}>
+            <li
+              key={index}
+              ref={(el) => (itemsRef.current[index] = el)}
+              onClick={() => setShowMenu(false)}
+            >
               <Link href={item.redirect}>{item.name}</Link>
             </li>
           ))}

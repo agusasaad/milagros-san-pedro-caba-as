@@ -47,14 +47,14 @@
 
 .content_carrucel {
   display: flex;
-  width: calc(410px * 12);
+  width: calc(405px * 12);
   animation: animacion 50s linear infinite;
 }
 
 .content_carrucel img {
   width: 400px;
   height: 450px;
-  margin: 0px 10px;
+  margin: 0px 5px;
   object-fit: cover;
 }
 
@@ -63,7 +63,7 @@
     transform: translateX(0);
   }
   100% {
-    transform: translateX(calc(-410px * 6));
+    transform: translateX(calc(-405px * 6));
   }
 }
 
@@ -75,7 +75,7 @@
 
 @media (max-width: 500px) {
   .container .content .title h2 {
-    font-size: 35px;
+    font-size: 34px;
   }
   .content_carrucel {
     display: flex;
@@ -85,9 +85,7 @@
 
   .content_carrucel img {
     width: 350px;
-    height: 400px;
-    margin: 0px 10px;
-    object-fit: cover;
+    height: 350px;
   }
 
   @keyframes animacion {
@@ -95,7 +93,7 @@
       transform: translateX(0);
     }
     100% {
-      transform: translateX(calc(-360px * 6));
+      transform: translateX(calc(-355px * 6));
     }
   }
 }

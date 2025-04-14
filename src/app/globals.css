@@ -2,12 +2,15 @@
   --bg-white: rgb(249, 253, 254);
   --title-white: #ffffff;
   --text-white: rgb(231, 231, 231);
+  --bg-button: #b28964;
+  --bg-icon: #8f6a4a;
 }
 
 html,
 body {
   max-width: 100vw;
   background: var(--bg-white);
+  scroll-behavior: smooth;
 }
 
 * {

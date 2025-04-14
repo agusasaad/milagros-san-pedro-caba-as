@@ -10,7 +10,7 @@ const Hamburguer = ({
     <svg
       id='Hamburguer'
       stroke={color}
-      fill='none'
+      fill={color}
       strokeWidth={0.8}
       viewBox='0 0 23 24'
       strokeLinecap='round'
@@ -19,7 +19,10 @@ const Hamburguer = ({
       width={width}
       xmlns='http://www.w3.org/2000/svg'
       className={showMenu ? 'open' : ''}
-      style={{ transition: '0.3s ease', mixBlendMode: 'difference' }}
+      style={{
+        transition: '0.3s ease',
+        mixBlendMode: 'difference',
+      }}
     >
       <line
         x1={0}
