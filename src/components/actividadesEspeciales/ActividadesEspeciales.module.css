@@ -17,11 +17,11 @@
   grid-template-columns: 1fr 1fr;
   align-items: stretch;
   background: rgb(242, 242, 242);
-  position: sticky;
-  top: 120px;
+  /* position: sticky; */
+  /* top: 120px; */
   border-radius: 10px;
   overflow: hidden;
-  border: 1px solid rgb(226, 226, 226);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.044);
 }
 
 .info_title {
@@ -31,6 +31,7 @@
   justify-content: center;
   gap: 5px;
   padding: 50px;
+  border: 1px solid rgb(236, 236, 236);
 }
 
 .info_title h2 {
@@ -50,7 +51,7 @@
   font-size: 16px;
   font-weight: 300;
   line-height: 35px;
-  opacity: 50%;
+  opacity: 60%;
 }
 
 .info_title a {

@@ -36,7 +36,7 @@ const NavBar = () => {
     },
     {
       name: 'Retiros',
-      redirect: params === '/' ? '#retiro' : '/#retiro',
+      redirect: params === '/' ? '#retiros' : '/#retiros',
     },
   ]
 

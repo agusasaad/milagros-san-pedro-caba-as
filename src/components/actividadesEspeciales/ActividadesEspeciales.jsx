@@ -32,7 +32,7 @@ const ActividadesEspeciales = () => {
         </div>
       </div>
       {actividadesEspeciales.map((activity, idx) => (
-        <div id={activity.id} className={styles.content} key={idx}>
+        <div id={`${activity.id}`} className={styles.content} key={idx}>
           <div className={styles.info_title}>
             <h2>{activity.titulo}</h2>
             <h3>{activity.subtitulo}</h3>

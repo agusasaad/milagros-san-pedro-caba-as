@@ -144,7 +144,7 @@ export const actividadesEspeciales = [
     link: 'egresaditos',
   },
   {
-    id: 'retiro',
+    id: 'retiros',
     titulo: 'Retiros',
     subtitulo: 'Desconectá para reconectar',
     descripcion:
