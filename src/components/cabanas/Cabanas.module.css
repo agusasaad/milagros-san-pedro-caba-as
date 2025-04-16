@@ -18,9 +18,7 @@
 
 .title {
   display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: flex-start;
+  flex-direction: column;
   gap: 15px;
   column-gap: 100px;
   max-width: 90%;
@@ -29,7 +27,8 @@
 .container .content .title h2 {
   font-family: var(--font-lustria);
   font-size: 45px;
-  font-weight: 400;
+  font-weight: 600;
+  letter-spacing: 0.2px;
   text-wrap: nowrap;
 }
 
@@ -76,6 +75,7 @@
 @media (max-width: 500px) {
   .container .content .title h2 {
     font-size: 34px;
+    font-weight: 400;
   }
   .content_carrucel {
     display: flex;

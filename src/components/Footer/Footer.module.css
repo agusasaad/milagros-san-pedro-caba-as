@@ -1,0 +1,167 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: hidden;
+  background-color: rgb(20, 20, 20);
+}
+
+.divider {
+  width: 100%;
+  border-top: 1px dashed #ffffff24;
+}
+
+.full_content {
+  width: 90%;
+  max-width: 1400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.content_list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 70px 0px 70px 0px;
+}
+
+.content_list .logo {
+  height: min-content;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--rubik);
+  font-size: 25px;
+  font-weight: 300;
+  color: white;
+}
+
+.content_list .logo strong {
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+.list,
+.navigation,
+.social {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.list h5,
+.navigation h5,
+.social h5 {
+  font-size: 23px;
+  color: white;
+  font-weight: 400;
+}
+
+.list ul {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.list ul li {
+  font-size: 15px;
+  font-weight: 300;
+  color: white;
+  opacity: 60%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 25px;
+}
+
+.navigation ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.navigation ul li {
+  font-size: 15px;
+  font-weight: 300;
+  opacity: 60%;
+  color: white;
+  line-height: 25px;
+}
+
+.social .social_list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  opacity: 60%;
+}
+
+.social .social_list span {
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  padding: 13px;
+  border-radius: 50%;
+}
+
+.copyright {
+  margin: 30px 0px;
+  font-size: 14px;
+  color: white;
+  font-weight: 300;
+  opacity: 60%;
+}
+
+@media (max-width: 1200px) {
+  .content_list {
+    padding: 70px 0px;
+    row-gap: 50px;
+    flex-wrap: wrap;
+    column-gap: 50px;
+    justify-content: space-between;
+  }
+
+  .logo {
+    min-width: 267px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .list {
+    min-width: 267px;
+  }
+  .navigation {
+    min-width: 267px;
+  }
+
+  .social {
+    min-width: 267px;
+  }
+}
+
+@media (max-width: 650px) {
+  .container {
+    background-position: center;
+  }
+
+  .content_list {
+    padding: 50px 20px 30px 20px;
+  }
+
+  .content_list .logo {
+    width: 100%;
+  }
+
+  .social_list {
+    justify-content: flex-start !important;
+    gap: 50px;
+  }
+
+  .copyright {
+    text-align: center;
+    line-height: 30px;
+  }
+}

@@ -8,6 +8,7 @@ import {
   animationNavBar,
   toggleMenuAnimation,
 } from '@/animations/Gsap'
+import { usePathname } from 'next/navigation'
 
 const NavBar = () => {
   const [showMenu, setShowMenu] = useState(false)
@@ -29,7 +30,7 @@ const NavBar = () => {
       redirect: '#diadecampo',
     },
     {
-      name: 'Egresados',
+      name: 'Egresaditos',
       redirect: '#egresados',
     },
     {
@@ -38,10 +39,12 @@ const NavBar = () => {
     },
   ]
 
+  const pathname = usePathname()
+
   useEffect(() => {
     animateInNavBar(logoRef.current, itemsRef.current, buttonRef.current)
-    animationNavBar({ buttonRef })
-  }, [])
+    animationNavBar({ buttonRef, pathname })
+  }, [pathname])
 
   useEffect(() => {
     if (window.innerWidth > 1000) return

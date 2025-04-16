@@ -1,5 +1,6 @@
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { usePathname } from 'next/navigation'
 
 gsap.registerPlugin(ScrollTrigger)
 //animacion de entrada para el navbar
@@ -24,10 +25,12 @@ export const animateInNavBar = (logo, items, button) => {
   }
 }
 //animacion de scroll para el navabar
-export const animationNavBar = ({ buttonRef }) => {
+
+export const animationNavBar = ({ buttonRef, pathname }) => {
+  console.log(pathname)
   const tl = gsap.timeline({
     scrollTrigger: {
-      trigger: '#cabañas',
+      trigger: pathname !== '/' ? '#container_all' : '#cabañas',
       start: 'top top',
       end: 'top',
       scrub: 1,
@@ -37,16 +40,16 @@ export const animationNavBar = ({ buttonRef }) => {
   tl.to(
     '#header',
     {
-      background: 'rgb(249, 253, 254)',
-      boxShadow: '0 2px 6px rgba(0, 0, 0, 0.04)',
+      background: 'rgb(253, 253, 253)',
+      border: '1px solid rgba(24, 24, 24, 0.08)',
       ease: 'none',
     },
     0
   ).to(
     buttonRef.current,
     {
-      border: '1px solid #b28964',
-      color: 'rgb(139, 107, 48)',
+      border: '1px solid #a0896d',
+      background: '#a0896d',
       ease: 'none',
     },
     0

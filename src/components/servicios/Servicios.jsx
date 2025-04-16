@@ -5,6 +5,7 @@ import { cabanas, serviciosGenerales } from '@/utils/InfoCabanas'
 import Person from '@/assets/icon/Person'
 import Arrow from '@/assets/icon/Arrow'
 import { useState } from 'react'
+import Link from 'next/link'
 
 const Servicios = () => {
   const [showServicios, setShowServicios] = useState(false)
@@ -15,7 +16,7 @@ const Servicios = () => {
           <h2>Cabañas a tu Medida</h2>
           <button onClick={() => setShowServicios(!showServicios)}>
             Todas las cabañas incluyen{' '}
-            <Arrow width='16px' height='16px' color='rgb(139, 107, 48)' />
+            <Arrow width='16px' height='16px' color='white' />
           </button>
 
           {showServicios && (
@@ -33,7 +34,7 @@ const Servicios = () => {
 
         <div className={styles.cabañas_container}>
           {cabanas.map((item, idx) => (
-            <div key={idx} className={styles.servicio}>
+            <Link href={`/${item.ruta}`} key={idx} className={styles.servicio}>
               <div className={styles.overlay}>
                 <div className={styles.info}>
                   <div className={styles.title_capacidad}>
@@ -44,7 +45,7 @@ const Servicios = () => {
                       {item.capacidad}
                     </span>
                   </div>
-                  <p>{item.descripcion}</p>
+                  <p>{item.descripcionCorta}</p>
                 </div>
               </div>
               <Image
@@ -53,7 +54,7 @@ const Servicios = () => {
                 height={700}
                 alt={item.nombre}
               />
-            </div>
+            </Link>
           ))}
         </div>
       </div>

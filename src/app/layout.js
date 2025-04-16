@@ -1,6 +1,7 @@
 import { Poppins, Lustria } from 'next/font/google'
 import './globals.css'
 import NavBar from '@/components/navBar/NavBar'
+import Footer from '@/components/Footer/Footer'
 
 const poppins = Poppins({
   variable: '--font-inter',
@@ -27,6 +28,7 @@ export default function RootLayout({ children }) {
       <body className={`${poppins.className} ${lustria.variable}`}>
         <NavBar />
         {children}
+        <Footer />
       </body>
     </html>
   )

@@ -1,0 +1,237 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+}
+
+.header {
+  min-height: 350px;
+  background-size: cover;
+  background-position: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.header .overlay {
+  background: linear-gradient(rgba(0, 0, 0, 0.365) 0%, rgb(0, 0, 0) 100%);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 30px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.header .overlay h1 {
+  width: 90%;
+  font-family: var(--font-lustria);
+  font-size: 40px;
+  color: white;
+  font-weight: 300;
+}
+
+.container_all {
+  position: relative;
+  z-index: 2;
+  background: var(--bg-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container .content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+}
+
+.content .detail_info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: auto;
+  min-height: 100vh;
+  padding: 0px 50px;
+}
+
+.detail_info h2,
+.servicos_container h2 {
+  font-family: var(--font-lustria);
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.container_icon {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  column-gap: 50px;
+  padding: 40px 0px 30px 0px;
+  opacity: 90%;
+  border-bottom: 1.5px dashed var(--arena);
+}
+
+.container_icon .icon {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.container_icon .icon i {
+  display: flex;
+  align-items: center;
+}
+
+.detail_info p {
+  padding: 30px 0px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 33px;
+  opacity: 80%;
+}
+
+.detail_info button {
+  font-family: inherit;
+  background-color: var(--sombra);
+  color: white;
+  font-weight: 400;
+  font-family: inherit;
+  font-size: 14px;
+  padding: 15px 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.container_img {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.container_img img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  object-position: top;
+}
+
+.servicos_container {
+  background: rgb(240, 231, 214);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 70px 0px;
+  gap: 30px;
+}
+
+.servicos_container .services {
+  width: 90%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.services .card {
+  border: 1px solid var(--arena);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 48px 32px;
+}
+
+.card span {
+  font-family: var(--font-lustria);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 28px;
+  font-weight: 400;
+  color: rgb(66, 66, 66);
+}
+
+@media (max-width: 950px) {
+  .container_all {
+    align-items: center;
+  }
+  .container .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .content .detail_info {
+    min-height: auto;
+    padding: 70px 0px;
+    max-width: 90%;
+  }
+
+  .container_img {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container_img img {
+    width: 100%;
+    height: auto;
+  }
+
+  .servicos_container .services {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .header {
+    min-height: 300px;
+  }
+  .header .overlay h1 {
+    font-size: 35px;
+  }
+
+  .content .detail_info {
+    padding: 50px 0px 50px 0px;
+  }
+
+  .content .detail_info h2 {
+    font-size: 25px;
+  }
+
+  .servicos_container {
+    padding: 50px 0px;
+    gap: 10px;
+  }
+
+  .servicos_container h2 {
+    font-size: 25px;
+    max-width: 90%;
+    line-height: 60px;
+  }
+
+  .servicos_container .services {
+    grid-template-columns: 1fr;
+  }
+
+  .card p {
+    font-size: 15px;
+    line-height: 28px;
+    font-weight: 300;
+    color: rgb(66, 66, 66);
+  }
+}

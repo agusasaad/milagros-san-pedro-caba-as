@@ -23,10 +23,10 @@ const HomePage = () => {
           Somos Pet Friendly{' '}
           <PetFriendly width='15px' height='15px' color='white' />
         </span>
-        <h1 ref={title}>Tu escape a la tranquilidad, comienza aquí.</h1>
+        <h1 ref={title}>Desconectá del ruido, Reconectá con la naturaleza.</h1>
         <p ref={text}>
-          Cabañas Milagros en San Pedro, Argentina.
-          <br /> Naturaleza, descanso y comodidad en un entorno único.
+          Cabañas rodeadas de verde, paz y experiencias <br /> únicas en San
+          Pedro.
         </p>
         <Link
           href='https://wa.me/5491158718755?text=Hola%21%20Estoy%20interesado%2Fa%20en%20alquilar%20una%20caba%C3%B1a%2C%20%C2%BFpodr%C3%ADas%20darme%20m%C3%A1s%20informaci%C3%B3n%3F'
@@ -34,7 +34,7 @@ const HomePage = () => {
           rel='noopener noreferrer'
           ref={button}
         >
-          Reserva tu lugar <ArrowLink width='16px' height='16px' />
+          Descubrí tu próximo descanso
         </Link>
       </div>
     </div>

@@ -9,6 +9,7 @@
   align-items: center;
   background-color: rgba(255, 255, 255, 0);
   overflow-x: hidden;
+  border: 1px solid rgba(24, 24, 24, 0);
 }
 
 .header nav {
@@ -55,10 +56,13 @@
   backdrop-filter: blur(5px);
   border: 1px solid white;
   color: white;
-  padding: 15px 25px;
+  width: 130px;
+  height: 50px;
   border-radius: 30px;
   display: flex;
   align-items: center;
+  justify-content: center;
+  font-size: 14px;
   gap: 5px;
 }
 
@@ -71,6 +75,7 @@
 @media (max-width: 950px) {
   .header {
     overflow: visible;
+    height: 100px;
   }
   .header nav ul {
     position: absolute;

@@ -1,9 +1,9 @@
 :root {
-  --bg-white: rgb(249, 253, 254);
+  --bg-white: rgb(255, 255, 255);
   --title-white: #ffffff;
   --text-white: rgb(231, 231, 231);
-  --bg-button: #b28964;
-  --bg-icon: #8f6a4a;
+  --sombra: #a0896d;
+  --arena: #cabb9f;
 }
 
 html,
