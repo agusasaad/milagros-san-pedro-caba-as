@@ -73,6 +73,12 @@
 }
 
 @media (max-width: 500px) {
+  .container {
+    padding: 35px 0px;
+  }
+  .content {
+    gap: 35px;
+  }
   .container .content .title h2 {
     font-size: 34px;
     font-weight: 400;

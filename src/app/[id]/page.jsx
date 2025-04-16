@@ -12,7 +12,7 @@ import LuCoffe from '@/assets/icon/LuCoffe'
 import LuFlame from '@/assets/icon/LuFlame'
 
 export default async function CabanaPage({ params }) {
-  const { id } = params
+  const { id } = await params
   const cabana = cabanas.find((c) => c.ruta === id)
 
   if (!cabana) return notFound()

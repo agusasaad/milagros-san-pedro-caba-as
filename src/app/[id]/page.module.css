@@ -14,7 +14,7 @@
 }
 
 .header .overlay {
-  background: linear-gradient(rgba(0, 0, 0, 0.365) 0%, rgb(0, 0, 0) 100%);
+  background: linear-gradient(rgba(0, 0, 0, 0.365) 0%, rgb(10, 10, 10) 100%);
   position: absolute;
   top: 0;
   left: 0;
@@ -70,7 +70,7 @@
   flex-direction: row;
   justify-content: flex-start;
   align-items: center;
-  column-gap: 50px;
+  column-gap: 100px;
   padding: 40px 0px 30px 0px;
   opacity: 90%;
   border-bottom: 1.5px dashed var(--arena);

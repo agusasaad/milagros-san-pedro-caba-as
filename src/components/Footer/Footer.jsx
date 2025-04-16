@@ -56,7 +56,7 @@ const Footer = () => {
               <Link href={params === '/' ? '#home' : '/#home'}>
                 <li>Inicio</li>
               </Link>
-              <Link href={params === '/' ? '#cabañas' : '/#cabañas'}>
+              <Link href={params === '/' ? '#servicios' : '/#servicios'}>
                 <li>Cabañas</li>
               </Link>
               <Link href={params === '/' ? '#diadecampo' : '/#diadecampo'}>

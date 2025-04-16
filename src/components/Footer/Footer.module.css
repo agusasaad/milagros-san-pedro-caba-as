@@ -149,6 +149,18 @@
 
   .content_list {
     padding: 50px 20px 30px 20px;
+    justify-content: center;
+  }
+
+  .list,
+  .navigation,
+  .social {
+    align-items: center;
+  }
+
+  .list ul,
+  .navigation ul {
+    align-items: center;
   }
 
   .content_list .logo {
@@ -156,7 +168,7 @@
   }
 
   .social_list {
-    justify-content: flex-start !important;
+    justify-content: center;
     gap: 50px;
   }
 

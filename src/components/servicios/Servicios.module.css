@@ -38,6 +38,7 @@
   font-family: inherit;
   background-color: var(--sombra);
   color: white;
+  /* border: 1px solid #9fa760; */
   font-weight: 400;
   font-family: inherit;
   font-size: 14px;
@@ -214,6 +215,9 @@
 }
 
 @media (max-width: 500px) {
+  .container {
+    padding: 0px 0px 35px 0px;
+  }
   .container .content .title h2 {
     font-size: 34px;
     line-height: 55px;

@@ -37,7 +37,7 @@ const ActividadesEspeciales = () => {
             <h2>{activity.titulo}</h2>
             <h3>{activity.subtitulo}</h3>
             <p>{activity.descripcion}</p>
-            <Link href={'/'} target='_blank' rel='noopener noreferrer'>
+            <Link href={`/${activity.link}`} rel='noopener noreferrer'>
               Más info
             </Link>
           </div>

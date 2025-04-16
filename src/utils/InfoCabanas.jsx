@@ -141,6 +141,7 @@ export const actividadesEspeciales = [
     descripcion:
       'Celebrá el cierre de una etapa rodeado de naturaleza. Viví un día único con acceso completo a nuestras instalaciones: pileta, quincho, canchas, espacio gastronómico y mucho más para compartir con tus compañeros.',
     imagen: image_campo_2,
+    link: 'egresaditos',
   },
   {
     id: 'retiro',
@@ -149,6 +150,7 @@ export const actividadesEspeciales = [
     descripcion:
       'Viví una experiencia única en plena naturaleza. Disfrutá de un día de calma y bienestar con acceso completo a nuestras instalaciones: quincho, pileta, canchas, espacios verdes y mucho más, ideal para retiros espirituales, grupales o de bienestar.',
     imagen: image_campo_3,
+    link: 'retiros',
   },
 ]
 

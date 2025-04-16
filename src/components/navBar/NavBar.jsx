@@ -8,7 +8,7 @@ import {
   animationNavBar,
   toggleMenuAnimation,
 } from '@/animations/Gsap'
-import { usePathname } from 'next/navigation'
+import { useParams, usePathname } from 'next/navigation'
 
 const NavBar = () => {
   const [showMenu, setShowMenu] = useState(false)
@@ -16,6 +16,7 @@ const NavBar = () => {
   const list = useRef(null)
   const itemsRef = useRef([])
   const buttonRef = useRef(null)
+  const params = useParams()
   const items = [
     {
       name: 'Inicio',
@@ -23,19 +24,19 @@ const NavBar = () => {
     },
     {
       name: 'Cabañas',
-      redirect: '#cabañas',
+      redirect: params === '/' ? '#servicios' : '/#servicios',
     },
     {
       name: 'Dia de Campo',
-      redirect: '#diadecampo',
+      redirect: params === '/' ? '#diadecampo' : '/#diadecampo',
     },
     {
       name: 'Egresaditos',
-      redirect: '#egresados',
+      redirect: params === '/' ? '#egresados' : '/#egresados',
     },
     {
-      name: 'Retiro',
-      redirect: '#retiro',
+      name: 'Retiros',
+      redirect: params === '/' ? '#retiro' : '/#retiro',
     },
   ]
 

@@ -27,13 +27,20 @@ export const animateInNavBar = (logo, items, button) => {
 //animacion de scroll para el navabar
 
 export const animationNavBar = ({ buttonRef, pathname }) => {
-  console.log(pathname)
+  ScrollTrigger.getAll().forEach((trigger) => trigger.kill())
+
+  const triggerSelector = pathname !== '/' ? '#container_all' : '#cabañas'
+  const triggerElement = document.querySelector(triggerSelector)
+
+  if (!triggerElement) return
+
   const tl = gsap.timeline({
     scrollTrigger: {
-      trigger: pathname !== '/' ? '#container_all' : '#cabañas',
+      trigger: triggerElement,
       start: 'top top',
       end: 'top',
       scrub: 1,
+      // markers: true,
     },
   })
 
@@ -55,6 +62,7 @@ export const animationNavBar = ({ buttonRef, pathname }) => {
     0
   )
 }
+
 //animacion para abrir el navbar en mobile
 export const toggleMenuAnimation = (element, itemsRef, show) => {
   if (!element) return

@@ -1,10 +1,15 @@
+'use client'
 import HomePage from '@/components/homePage/HomePage'
 import styles from './page.module.css'
 import Cabanas from '@/components/cabanas/Cabanas'
 import Servicios from '@/components/servicios/Servicios'
 import ActividadesEspeciales from '@/components/actividadesEspeciales/ActividadesEspeciales'
 import Contact from '@/components/contact/Contact'
-import Map from '@/components/map/Map'
+import dynamic from 'next/dynamic'
+
+const DynamicMap = dynamic(() => import('@/components/map/Map'), {
+  ssr: false,
+})
 
 export default function Home() {
   return (
@@ -12,9 +17,9 @@ export default function Home() {
       <HomePage />
       <Cabanas />
       <Servicios />
-      <ActividadesEspeciales />x
+      <ActividadesEspeciales />
       <Contact />
-      <Map />
+      <DynamicMap />
     </main>
   )
 }
