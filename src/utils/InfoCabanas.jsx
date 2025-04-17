@@ -138,7 +138,7 @@ export const serviciosGenerales = [
 export const actividadesEspeciales = [
   {
     id: 'egresados',
-    titulo: 'Egresadaditos',
+    titulo: 'Egresaditos',
     subtitulo: 'Tu festejo, al aire libre',
     descripcion:
       'Celebrá el cierre de una etapa rodeado de naturaleza. Viví un día único con acceso completo a nuestras instalaciones: pileta, quincho, canchas, espacio gastronómico y mucho más para compartir con tus compañeros.',
