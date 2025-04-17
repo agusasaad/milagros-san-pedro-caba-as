@@ -33,7 +33,7 @@ const Contact = () => {
 
     const body = {
       from: `"${formData.nombre}" <${formData.email}>`,
-      to: 'hernancarrazan33@gmail.com',
+      to: 'milagrosdesanpedro01@gmail.com',
       subject: 'Nueva consulta desde la web',
       message,
     }
@@ -152,7 +152,7 @@ const Contact = () => {
               />
             </label>
             <div className={styles.container_button}>
-              <button type='submit' disabled>
+              <button type='submit' disabled={isLoading}>
                 {isLoading ? <Spinner /> : 'Enviar consulta'}
               </button>
             </div>
