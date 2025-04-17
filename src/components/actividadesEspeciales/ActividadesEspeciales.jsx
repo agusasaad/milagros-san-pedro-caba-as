@@ -2,7 +2,7 @@ import styles from './ActividadesEspeciales.module.css'
 import { actividadesEspeciales } from '@/utils/InfoCabanas'
 import Image from 'next/image'
 import Link from 'next/link'
-import image_campo_1 from '@/assets/image/diadecampo/IMG-20250206-WA0060.jpg'
+import image_campo_1 from '@/assets/image/actividades_especiales_card/01.webp'
 
 const ActividadesEspeciales = () => {
   return (

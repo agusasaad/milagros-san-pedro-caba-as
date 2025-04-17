@@ -1,40 +1,43 @@
 'use client'
 import Image from 'next/image'
 import styles from './page.module.css'
-import imageCampo from '@/assets/image/diadecampo/WhatsApp Image 2025-04-15 at 12.27.19.jpeg'
-import image_01 from '@/assets/image/carrucel_egresaditos/imagen_01.jpeg'
-import image_02 from '@/assets/image/carrucel_egresaditos/imagen_02.jpeg'
-import image_03 from '@/assets/image/carrucel_egresaditos/imagen_03.jpeg'
-import image_04 from '@/assets/image/carrucel_egresaditos/imagen_04.jpeg'
-import image_05 from '@/assets/image/carrucel_egresaditos/imagen_05.jpeg'
-import image_06 from '@/assets/image/carrucel_egresaditos/imagen_06.jpeg'
-import image_07 from '@/assets/image/carrucel_egresaditos/imagen_07.jpeg'
-import image_08 from '@/assets/image/carrucel_egresaditos/imagen_08.jpeg'
-import image_09 from '@/assets/image/carrucel_egresaditos/imagen_09.jpeg'
-import image_10 from '@/assets/image/carrucel_egresaditos/imagen_10.jpeg'
-import image_11 from '@/assets/image/carrucel_egresaditos/imagen_11.jpeg'
-import image_12 from '@/assets/image/carrucel_egresaditos/imagen_12.jpeg'
-import image_13 from '@/assets/image/carrucel_egresaditos/imagen_14.jpeg'
-import image_14 from '@/assets/image/carrucel_egresaditos/imagen_15.jpeg'
+import imageCampo from '@/assets/image/actividades_especiales_card/05.webp'
 import Contact from '@/components/contact/Contact'
 import dynamic from 'next/dynamic'
+
 const DynamicMap = dynamic(() => import('@/components/map/Map'), { ssr: false })
 
+// Import de imágenes enumeradas
+import img01 from '@/assets/image/carrucel_egresaditos/01.webp'
+import img02 from '@/assets/image/carrucel_egresaditos/02.webp'
+import img03 from '@/assets/image/carrucel_egresaditos/03.webp'
+import img04 from '@/assets/image/carrucel_egresaditos/04.webp'
+import img05 from '@/assets/image/carrucel_egresaditos/05.webp'
+import img06 from '@/assets/image/carrucel_egresaditos/06.webp'
+import img07 from '@/assets/image/carrucel_egresaditos/07.webp'
+import img08 from '@/assets/image/carrucel_egresaditos/08.webp'
+import img09 from '@/assets/image/carrucel_egresaditos/09.webp'
+import img10 from '@/assets/image/carrucel_egresaditos/10.webp'
+import img11 from '@/assets/image/carrucel_egresaditos/11.webp'
+import img12 from '@/assets/image/carrucel_egresaditos/12.webp'
+import img13 from '@/assets/image/carrucel_egresaditos/13.webp'
+import img14 from '@/assets/image/carrucel_egresaditos/14.webp'
+
 const array = [
-  { src: image_01, alt: 'Imagen 1 - Egresaditos' },
-  { src: image_02, alt: 'Imagen 2 - Egresaditos' },
-  { src: image_03, alt: 'Imagen 3 - Egresaditos' },
-  { src: image_04, alt: 'Imagen 4 - Egresaditos' },
-  { src: image_05, alt: 'Imagen 5 - Egresaditos' },
-  { src: image_06, alt: 'Imagen 6 - Egresaditos' },
-  { src: image_07, alt: 'Imagen 7 - Egresaditos' },
-  { src: image_08, alt: 'Imagen 8 - Egresaditos' },
-  { src: image_09, alt: 'Imagen 9 - Egresaditos' },
-  { src: image_10, alt: 'Imagen 10 - Egresaditos' },
-  { src: image_11, alt: 'Imagen 11 - Egresaditos' },
-  { src: image_12, alt: 'Imagen 12 - Egresaditos' },
-  { src: image_13, alt: 'Imagen 14 - Egresaditos' },
-  { src: image_14, alt: 'Imagen 15 - Egresaditos' },
+  { src: img01, alt: 'Imagen 1 - Egresaditos' },
+  { src: img02, alt: 'Imagen 2 - Egresaditos' },
+  { src: img03, alt: 'Imagen 3 - Egresaditos' },
+  { src: img04, alt: 'Imagen 4 - Egresaditos' },
+  { src: img05, alt: 'Imagen 5 - Egresaditos' },
+  { src: img06, alt: 'Imagen 6 - Egresaditos' },
+  { src: img07, alt: 'Imagen 7 - Egresaditos' },
+  { src: img08, alt: 'Imagen 8 - Egresaditos' },
+  { src: img09, alt: 'Imagen 9 - Egresaditos' },
+  { src: img10, alt: 'Imagen 10 - Egresaditos' },
+  { src: img11, alt: 'Imagen 11 - Egresaditos' },
+  { src: img12, alt: 'Imagen 12 - Egresaditos' },
+  { src: img13, alt: 'Imagen 13 - Egresaditos' },
+  { src: img14, alt: 'Imagen 14 - Egresaditos' },
 ]
 
 const detalles = [
@@ -69,7 +72,7 @@ export default function Egresaditos() {
             Convertí el cierre del jardín o la primaria en un día inolvidable.
             En nuestro campo de seis hectáreas rodeado de naturaleza, los más
             chicos disfrutan de una jornada completa pensada especialmente para
-            ellos: juegos, pileta,jacuzzi, deporte, buena comida y mucha
+            ellos: juegos, pileta, jacuzzi, deporte, buena comida y mucha
             diversión al aire libre.
           </p>
 

@@ -36,7 +36,7 @@ const Footer = () => {
                 </li>
               </Link>
               <Link
-                href='https://maps.app.goo.gl/mVki9DknJVvKF6do9'
+                href='https://maps.app.goo.gl/rkHofAPPQdBKADNx7'
                 target='_blank'
               >
                 <li>
@@ -53,7 +53,7 @@ const Footer = () => {
           <div className={styles.navigation}>
             <h5>Navegación</h5>
             <ul>
-              <Link href={params === '/' ? '#home' : '/#home'}>
+              <Link href={'/'}>
                 <li>Inicio</li>
               </Link>
               <Link href={params === '/' ? '#servicios' : '/#servicios'}>
@@ -65,7 +65,7 @@ const Footer = () => {
               <Link href={params === '/' ? '#egresados' : '/#egresados'}>
                 <li>Egresaditos</li>
               </Link>
-              <Link href={params === '/' ? '#retiro' : '/#retiro'}>
+              <Link href={params === '/' ? '#retiros' : '/#retiros'}>
                 <li>Retiro</li>
               </Link>
             </ul>

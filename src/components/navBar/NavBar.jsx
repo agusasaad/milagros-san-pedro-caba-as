@@ -40,8 +40,6 @@ const NavBar = () => {
     },
   ]
 
-  const pathname = usePathname()
-
   useEffect(() => {
     animateInNavBar(logoRef.current, itemsRef.current, buttonRef.current)
     animationNavBar({ buttonRef })
@@ -69,9 +67,13 @@ const NavBar = () => {
             </li>
           ))}
         </ul>
-        <button className={styles.button_contact} ref={buttonRef}>
+        <Link
+          href={params === '/' ? '#contact' : '/#contact'}
+          className={styles.button_contact}
+          ref={buttonRef}
+        >
           Contactanos
-        </button>
+        </Link>
         <button
           aria-label='menu_hamburguesa'
           className={styles.Hamburguer}
