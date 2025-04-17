@@ -3,7 +3,7 @@ import styles from './Contact.module.css'
 import Link from 'next/link'
 import { contactInfo } from '@/utils/InfoCabanas'
 
-const Contact = () => {
+const Contact = ({ showTitle }) => {
   const items = [
     {
       name: 'Cabañas',

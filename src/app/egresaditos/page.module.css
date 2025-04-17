@@ -54,7 +54,7 @@
   width: 100%;
   display: flex;
   justify-content: center;
-  padding: 50px 0px;
+  padding: 50px 0px 50px 0px;
 }
 
 .info {
@@ -62,7 +62,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 30px;
   max-width: 1450px;
 }
 
@@ -77,7 +77,6 @@
 .carrucel_container {
   width: 100%;
   overflow: hidden;
-  margin: 30px 0px;
 }
 
 .content_carrucel {
@@ -99,7 +98,6 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 30px;
-  margin: 30px 0px;
 }
 
 .detalles li {
@@ -111,9 +109,12 @@
 }
 
 .ubicacion {
-  font-weight: 400 !important;
+  width: 90% !important;
+  font-weight: 300 !important;
   line-height: 35px;
   margin-top: 10px;
+  border-top: 1px solid grey;
+  padding: 20px 0px;
 }
 
 @keyframes animacion {
@@ -131,7 +132,7 @@
     width: 100%;
     display: flex;
     justify-content: center;
-    padding: 30px 0px;
+    padding: 30px 0px 50px 0px;
   }
   .overlay h1 {
     font-size: 35px;
@@ -149,7 +150,10 @@
   .detalles {
     margin: 0px;
     grid-template-columns: 1fr;
-    gap: 20px;
+  }
+  .detalles li {
+    line-height: 30px;
+    width: 100%;
   }
   .content_carrucel {
     display: flex;

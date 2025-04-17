@@ -44,8 +44,8 @@ const NavBar = () => {
 
   useEffect(() => {
     animateInNavBar(logoRef.current, itemsRef.current, buttonRef.current)
-    animationNavBar({ buttonRef, pathname })
-  }, [pathname])
+    animationNavBar({ buttonRef })
+  }, [])
 
   useEffect(() => {
     if (window.innerWidth > 1000) return

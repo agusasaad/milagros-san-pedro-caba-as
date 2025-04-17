@@ -10,6 +10,7 @@ import LuSnowflake from '@/assets/icon/LuSnowflake'
 import LuTv from '@/assets/icon/LuTv'
 import LuCoffe from '@/assets/icon/LuCoffe'
 import LuFlame from '@/assets/icon/LuFlame'
+import Link from 'next/link'
 
 export default async function CabanaPage({ params }) {
   const { id } = await params
@@ -19,35 +20,39 @@ export default async function CabanaPage({ params }) {
 
   const servicio_cabaña = [
     {
-      icon: <FaBed color='var(--sombra)' width='24px' height='24px' />,
+      icon: <FaBed color='var(--verde-oscuro)' width='24px' height='24px' />,
       label: 'Ropa de cama y toallas',
       descripcion:
         'Incluye sábanas, frazadas y toallas limpias para tu estadía.',
     },
     {
-      icon: <LuUtensils color='var(--sombra)' width='24px' height='24px' />,
+      icon: (
+        <LuUtensils color='var(--verde-oscuro)' width='24px' height='24px' />
+      ),
       label: 'Cocina equipada',
       descripcion: 'Heladera, horno, vajilla y utensilios para cocinar cómodo.',
     },
     {
-      icon: <LuSnowflake color='var(--sombra)' width='24px' height='24px' />,
+      icon: (
+        <LuSnowflake color='var(--verde-oscuro)' width='24px' height='24px' />
+      ),
       label: 'Aire acondicionado',
       descripcion:
         'Climatización frío/calor para mantener la temperatura ideal.',
     },
     {
-      icon: <LuTv color='var(--sombra)' width='24px' height='24px' />,
+      icon: <LuTv color='var(--verde-oscuro)' width='24px' height='24px' />,
       label: 'Tv Led, DirecTV y música',
       descripcion: 'Entretenimiento para todos: TV, canales y sonido ambiente.',
     },
     {
-      icon: <LuCoffe color='var(--sombra)' width='24px' height='24px' />,
+      icon: <LuCoffe color='var(--verde-oscuro)' width='24px' height='24px' />,
       label: 'Desayuno seco',
       descripcion:
         'Incluye café, té, azúcar y algunas delicias para comenzar el día.',
     },
     {
-      icon: <LuFlame color='var(--sombra)' width='24px' height='24px' />,
+      icon: <LuFlame color='var(--verde-oscuro)' width='24px' height='24px' />,
       label: 'Quincho con asador',
       descripcion:
         'Espacio compartido con parrilla para disfrutar al aire libre.',
@@ -80,7 +85,13 @@ export default async function CabanaPage({ params }) {
               </div>
             </div>
             <p>{cabana.descripcionLarga}</p>
-            <button>Reservar Ahora</button>
+            <Link
+              href='https://wa.me/5491158718755?text=Hola%21%20Estoy%20interesado%2Fa%20en%20alquilar%20una%20caba%C3%B1a%2C%20%C2%BFpodr%C3%ADas%20darme%20m%C3%A1s%20informaci%C3%B3n%3F'
+              target='_blank'
+              rel='noopener noreferrer'
+            >
+              Reserva cabaña
+            </Link>
           </div>
 
           <div className={styles.container_img}>

@@ -80,55 +80,57 @@ export const cabanas = [
 
 export const serviciosGenerales = [
   {
-    icon: <FaBed color='var(--sombra)' width='18px' height='18px' />,
+    icon: <FaBed color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Ropa de cama y toallas',
   },
   {
-    icon: <LuUtensils color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuUtensils color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Cocina equipada',
   },
   {
-    icon: <LuSnowflake color='var(--sombra)' width='18px' height='18px' />,
+    icon: (
+      <LuSnowflake color='var(--verde-oscuro)' width='18px' height='18px' />
+    ),
     label: 'Aire acondicionado',
   },
   {
-    icon: <LuTv color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuTv color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Tv Led, DirecTV y música',
   },
   {
-    icon: <LuCar color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuCar color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Cochera',
   },
   {
-    icon: <LuMountain color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuMountain color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Deck con vista',
   },
   {
-    icon: <LuChair color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuChair color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Reposeras',
   },
   {
-    icon: <LuWaves color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuWaves color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Piscina',
   },
   {
-    icon: <LuTreePine color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuTreePine color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Campo natural (6 ha)',
   },
   {
-    icon: <LuFlame color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuFlame color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Quincho con asador',
   },
   {
-    icon: <LuCoffe color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuCoffe color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Desayuno seco',
   },
   {
-    icon: <LuGamePad color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuGamePad color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Juegos y metegol',
   },
   {
-    icon: <LuDog color='var(--sombra)' width='18px' height='18px' />,
+    icon: <LuDog color='var(--verde-oscuro)' width='18px' height='18px' />,
     label: 'Pet Friendly',
   },
 ]
@@ -160,7 +162,7 @@ export const contactInfo = [
     text: 'Si tienes dudas o consultas, estamos disponibles para atenderte.',
     icon: <Phone width='11' height='11' />, // Puedes reemplazar con un ícono de una librería como FontAwesome
     phone: '+54 9 1158 71-8755',
-    color_icon: 'var(--sombra)',
+    color_icon: 'var(--verde-oscuro)',
     link: 'https://wa.me/5491158718755',
   },
   {
@@ -168,7 +170,7 @@ export const contactInfo = [
     text: 'Disfruta de la tranquilidad del campo en un entorno natural único.',
     icon: <Location width='11' height='11' />, // Puedes cambiarlo por otro ícono de ubicación
     location: 'San Pedro, Buenos Aires',
-    color_icon: 'var(--sombra)',
+    color_icon: 'var(--verde-oscuro)',
     link: 'https://maps.app.goo.gl/rkHofAPPQdBKADNx7',
   },
   {
@@ -176,7 +178,7 @@ export const contactInfo = [
     text: 'Envíanos un correo con tu consulta y te responderemos a la brevedad.',
     icon: <Email width='11' height='11' />, // Ícono de correo electrónico
     email: 'milagrosdesanpedro01@gmail.com',
-    color_icon: 'var(--sombra)',
+    color_icon: 'var(--verde-oscuro)',
     link: 'mailto:milagrosdesanpedro01@gmail.com',
   },
 ]

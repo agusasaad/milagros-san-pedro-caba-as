@@ -17,8 +17,6 @@
   grid-template-columns: 1fr 1fr;
   align-items: stretch;
   background: rgb(242, 242, 242);
-  /* position: sticky; */
-  /* top: 120px; */
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.044);
@@ -44,7 +42,7 @@
 .info_title h3 {
   font-size: 18px;
   font-weight: 400;
-  color: var(--sombra);
+  color: var(--verde-oscuro);
   line-height: 40px;
 }
 .info_title p {
@@ -55,7 +53,7 @@
 }
 
 .info_title a {
-  background: var(--sombra);
+  background: var(--verde-agua);
   width: 130px;
   height: 50px;
   display: flex;
@@ -67,7 +65,8 @@
   font-family: inherit;
   font-size: 15px;
   border-radius: 30px;
-  color: white;
+  color: black;
+  box-shadow: var(--box-shadow);
 }
 
 .container_images {

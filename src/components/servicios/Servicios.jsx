@@ -16,7 +16,7 @@ const Servicios = () => {
           <h2>Cabañas a tu Medida</h2>
           <button onClick={() => setShowServicios(!showServicios)}>
             Todas las cabañas incluyen{' '}
-            <Arrow width='16px' height='16px' color='white' />
+            <Arrow width='16px' height='16px' color='black' />
           </button>
 
           {showServicios && (

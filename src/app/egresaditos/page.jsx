@@ -1,3 +1,4 @@
+'use client'
 import Image from 'next/image'
 import styles from './page.module.css'
 import imageCampo from '@/assets/image/diadecampo/WhatsApp Image 2025-04-15 at 12.27.19.jpeg'
@@ -15,6 +16,9 @@ import image_11 from '@/assets/image/carrucel_egresaditos/imagen_11.jpeg'
 import image_12 from '@/assets/image/carrucel_egresaditos/imagen_12.jpeg'
 import image_13 from '@/assets/image/carrucel_egresaditos/imagen_14.jpeg'
 import image_14 from '@/assets/image/carrucel_egresaditos/imagen_15.jpeg'
+import Contact from '@/components/contact/Contact'
+import dynamic from 'next/dynamic'
+const DynamicMap = dynamic(() => import('@/components/map/Map'), { ssr: false })
 
 const array = [
   { src: image_01, alt: 'Imagen 1 - Egresaditos' },
@@ -102,12 +106,10 @@ export default function Egresaditos() {
               <li key={idx}>{item}</li>
             ))}
           </ul>
-          <p className={styles.ubicacion}>
-            📍 Estamos ubicados en Ruta 191 km 10.500 – San Pedro, Buenos Aires.
-            Un lugar tranquilo, accesible y rodeado de verde.
-          </p>
         </div>
       </div>
+      <Contact />
+      <DynamicMap />
     </section>
   )
 }

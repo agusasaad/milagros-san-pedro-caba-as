@@ -85,7 +85,7 @@
 
 .form_group label input {
   border: none;
-  border-bottom: 1.5px solid var(--sombra);
+  border-bottom: 1.5px solid var(--verde-oscuro);
   width: 100%;
   background: transparent;
   padding: 5px 0px 10px 0px;
@@ -97,7 +97,7 @@
 
 .form_group label select {
   border: none;
-  border-bottom: 1.5px solid var(--sombra);
+  border-bottom: 1.5px solid var(--verde-oscuro);
   width: 100%;
   background: transparent;
   padding: 5px 0px 10px 0px;
@@ -109,7 +109,7 @@
 
 .form_and_data form label textarea {
   border: none;
-  border-bottom: 1.5px solid var(--sombra);
+  border-bottom: 1.5px solid var(--verde-oscuro);
   width: 100%;
   min-height: 100px;
   background: transparent;
@@ -129,8 +129,9 @@
 }
 
 .container_button button {
-  background: var(--sombra);
-  color: white;
+  background: var(--verde-agua);
+  box-shadow: var(--box-shadow);
+  color: black;
   padding: 15px 20px;
   font-family: inherit;
   font-weight: 400;
@@ -189,8 +190,8 @@
 .card .icon_text span {
   font-size: 14px;
   font-weight: 400;
-  color: var(--bg-button);
-  border-bottom: 1px solid var(--bg-button);
+  color: var(--verde-oscuro);
+  border-bottom: 1px solid var(--verde-oscuro);
 }
 
 @media (max-width: 768px) {

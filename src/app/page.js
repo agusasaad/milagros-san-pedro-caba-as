@@ -18,7 +18,7 @@ export default function Home() {
       <Cabanas />
       <Servicios />
       <ActividadesEspeciales />
-      <Contact />
+      <Contact showTitle={true} />
       <DynamicMap />
     </main>
   )

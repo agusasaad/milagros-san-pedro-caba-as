@@ -36,9 +36,9 @@
 
 .title button {
   font-family: inherit;
-  background-color: var(--sombra);
-  color: white;
-  /* border: 1px solid #9fa760; */
+  background-color: var(--verde-agua);
+  box-shadow: var(--box-shadow);
+  color: black;
   font-weight: 400;
   font-family: inherit;
   font-size: 14px;

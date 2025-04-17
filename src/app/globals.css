@@ -2,8 +2,9 @@
   --bg-white: rgb(255, 255, 255);
   --title-white: #ffffff;
   --text-white: rgb(231, 231, 231);
-  --sombra: #a0896d;
-  --arena: #cabb9f;
+  --verde-agua: #e9edc9;
+  --box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  --verde-oscuro: #8c965f;
 }
 
 html,

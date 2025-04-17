@@ -26,21 +26,16 @@ export const animateInNavBar = (logo, items, button) => {
 }
 //animacion de scroll para el navabar
 
-export const animationNavBar = ({ buttonRef, pathname }) => {
+export const animationNavBar = ({ buttonRef }) => {
+  // Limpiar triggers anteriores
   ScrollTrigger.getAll().forEach((trigger) => trigger.kill())
-
-  const triggerSelector = pathname !== '/' ? '#container_all' : '#cabañas'
-  const triggerElement = document.querySelector(triggerSelector)
-
-  if (!triggerElement) return
 
   const tl = gsap.timeline({
     scrollTrigger: {
-      trigger: triggerElement,
-      start: 'top top',
-      end: 'top',
+      trigger: document.body, // Se aplica al scroll general
+      start: 'top+=350',
+      end: '+=1', // lo mantiene activo mientras se scrollea
       scrub: 1,
-      // markers: true,
     },
   })
 
@@ -55,9 +50,11 @@ export const animationNavBar = ({ buttonRef, pathname }) => {
   ).to(
     buttonRef.current,
     {
-      border: '1px solid #a0896d',
-      background: '#a0896d',
+      border: '1px solid #e9edc9',
+      background: '#e9edc9',
+      boxShadow: '0 2px 6px rgba(0, 0, 0, 0.06)',
       ease: 'none',
+      color: 'black',
     },
     0
   )
