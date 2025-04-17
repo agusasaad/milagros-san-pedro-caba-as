@@ -26,7 +26,6 @@ const Contact = () => {
       Nombre: ${formData.nombre}
       Correo: ${formData.email}
       Teléfono: ${formData.telefono}
-      Fecha: ${formData.fecha || 'No especificada'}
       Servicio: ${formData.servicio}
       Consulta: ${formData.mensaje}
     `
