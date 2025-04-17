@@ -20,6 +20,7 @@ import cabana_ruta_01 from '@/assets/image/cabanas/cabana_ruta/02.webp'
 import cabana_ruta_02 from '@/assets/image/cabanas/cabana_ruta/03.webp'
 import cabana_ruta_03 from '@/assets/image/cabanas/cabana_ruta/04.webp'
 
+import image_campo_1 from '@/assets/image/actividades_especiales_card/01.webp'
 import image_campo_2 from '@/assets/image/actividades_especiales_card/05.webp'
 import image_campo_3 from '@/assets/image/actividades_especiales_card/04.webp'
 
@@ -137,6 +138,15 @@ export const serviciosGenerales = [
 
 export const actividadesEspeciales = [
   {
+    id: 'diadecampo',
+    titulo: 'Dia de Pileta',
+    subtitulo: 'Jornada de 10:30 a 20 hs sin alojamiento',
+    descripcion:
+      'Accedé a todas nuestras instalaciones sin hospedarte incluyendo quincho con asador, pileta, canchas deportivas, estacionamiento, juegos y mucho más. Ideal para cumpleaños, despedidas, reuniones familiares o de amigos.',
+    imagen: image_campo_1,
+    link: 'diadepileta',
+  },
+  {
     id: 'egresados',
     titulo: 'Egresaditos',
     subtitulo: 'Tu festejo, al aire libre',
@@ -160,7 +170,7 @@ export const contactInfo = [
   {
     title: 'Comunicate con nosotros',
     text: 'Si tienes dudas o consultas, estamos disponibles para atenderte.',
-    icon: <Phone width='11' height='11' />, // Puedes reemplazar con un ícono de una librería como FontAwesome
+    icon: <Phone width='11' height='11' />,
     phone: '+54 9 1158 71-8755',
     color_icon: 'var(--verde-oscuro)',
     link: 'https://wa.me/5491158718755',

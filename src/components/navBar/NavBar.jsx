@@ -29,7 +29,7 @@ const NavBar = () => {
       redirect: params === '/' ? '#servicios' : '/#servicios',
     },
     {
-      name: 'Dia de Campo',
+      name: 'Dia de Pileta',
       redirect: params === '/' ? '#diadecampo' : '/#diadecampo',
     },
     {
