@@ -93,7 +93,7 @@
 .social .social_list {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
   gap: 30px;
   opacity: 60%;

@@ -81,16 +81,16 @@ const Footer = () => {
                   <Instagram color='white' width='20px' height='20px' />
                 </span>
               </Link>
-              <Link
-                href='https://www.tiktok.com/@zebra.eventos?_t=ZM-8ulQaZe1nXh&_r=1'
+              {/* <Link
+                href='https://www.instagram.com/milagrosdesanpedro/#'
                 target='_blank'
               >
                 <span>
                   <TikTok color='white' width='20px' height='20px' />
                 </span>
-              </Link>
+              </Link> */}
               <Link
-                href='https://www.facebook.com/zebralagoeventos?rdid=S9lRCOtKa2oYpVb1&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16GeEaqq5S%2F#'
+                href='https://www.facebook.com/milagrosdesanpedro'
                 target='_blank'
               >
                 <span>
@@ -103,7 +103,7 @@ const Footer = () => {
         <div className={styles.divider}></div>
         <div className={styles.copyright}>
           <p>
-            © 2021, Todos los derechos reservados Cabañas Milagros, San Pedro.
+            © 2025, Todos los derechos reservados Cabañas Milagros, San Pedro.
           </p>
         </div>
       </div>
