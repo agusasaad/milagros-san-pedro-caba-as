@@ -20,8 +20,8 @@ import cabana_ruta_01 from '@/assets/image/cabanas/cabana_ruta/02.webp'
 import cabana_ruta_02 from '@/assets/image/cabanas/cabana_ruta/03.webp'
 import cabana_ruta_03 from '@/assets/image/cabanas/cabana_ruta/04.webp'
 
-import image_campo_2 from '@/assets/image/actividades_especiales_card/02.webp'
-import image_campo_3 from '@/assets/image/actividades_especiales_card/03.webp'
+import image_campo_2 from '@/assets/image/actividades_especiales_card/05.webp'
+import image_campo_3 from '@/assets/image/actividades_especiales_card/04.webp'
 
 import Email from '@/assets/icon/Email'
 import Location from '@/assets/icon/Location'
