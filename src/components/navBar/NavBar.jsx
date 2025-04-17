@@ -8,7 +8,9 @@ import {
   animationNavBar,
   toggleMenuAnimation,
 } from '@/animations/Gsap'
-import { useParams, usePathname } from 'next/navigation'
+import { useParams } from 'next/navigation'
+import logo_nav from '@/assets/image/logo_nav 1.png'
+import Image from 'next/image'
 
 const NavBar = () => {
   const [showMenu, setShowMenu] = useState(false)
@@ -53,8 +55,13 @@ const NavBar = () => {
   return (
     <header className={styles.header} id='header'>
       <nav>
-        <Link href={'/'} className={styles.logo}>
-          <h3 ref={logoRef}>Cabañas Milagros</h3>
+        <Link href={'/'} className={styles.logo} ref={logoRef}>
+          <Image
+            src={logo_nav}
+            width={200}
+            height={50}
+            alt='logo_de_milagros'
+          />
         </Link>
         <ul ref={list}>
           {items.map((item, index) => (
