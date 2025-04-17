@@ -95,6 +95,13 @@
   font-weight: 300;
 }
 
+.form_group label input::placeholder,
+.form_and_data form label textarea::placeholder {
+  color: rgb(68, 68, 68);
+  font-weight: 300;
+  font-size: 14px;
+}
+
 .form_group label select {
   border: none;
   border-bottom: 1.5px solid var(--verde-oscuro);
@@ -103,8 +110,9 @@
   padding: 5px 0px 10px 0px;
   outline: none;
   font-family: inherit;
-  color: rgb(118, 118, 118);
+  color: rgb(60, 60, 60);
   font-weight: 300;
+  font-size: 14px;
 }
 
 .form_and_data form label textarea {
@@ -136,6 +144,9 @@
   font-family: inherit;
   font-weight: 400;
   font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .line {
