@@ -109,20 +109,39 @@ export const toggleMenuAnimation = (element, itemsRef, show) => {
 }
 
 export const animationHome = (subtitle, title) => {
-  gsap.fromTo(
-    [subtitle, title],
-    {
-      x: 100,
-      opacity: 0,
-      visibility: 'hidden',
-    },
-    {
-      x: 0,
-      opacity: 1,
-      visibility: 'visible',
-      ease: 'power1',
-      stagger: 0.1,
-      duration: 0.9,
-    }
-  )
+  if (window.innerWidth > 768) {
+    gsap.fromTo(
+      [subtitle, title],
+      {
+        x: 100,
+        opacity: 0,
+        visibility: 'hidden',
+      },
+      {
+        x: 0,
+        opacity: 1,
+        visibility: 'visible',
+        ease: 'power1',
+        stagger: 0.1,
+        duration: 0.9,
+      }
+    )
+  } else {
+    gsap.fromTo(
+      [subtitle, title],
+      {
+        y: 100,
+        opacity: 0,
+        visibility: 'hidden',
+      },
+      {
+        y: 0,
+        opacity: 1,
+        visibility: 'visible',
+        ease: 'power1',
+        stagger: 0.1,
+        duration: 0.9,
+      }
+    )
+  }
 }
